@@ -1,0 +1,364 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  color: #333;
+}
+
+.heading1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+}
+
+.heading2 {
+  font-size: 24px;
+  margin: 30px 0 20px 0;
+  color: #2c3e50;
+}
+
+.heading3 {
+  font-size: 18px;
+  margin: 20px 0 15px 0;
+  color: #34495e;
+}
+
+.paragraph {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.uploadSection {
+  background: #f5f5f5;
+  border-radius: 8px;
+  padding: 30px;
+  margin: 30px 0;
+}
+
+.fileInput,
+.tierSelect {
+  margin-bottom: 20px;
+}
+
+.label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.fileInputField,
+.selectField {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+}
+
+.fileInputField:disabled,
+.selectField:disabled {
+  background: #eee;
+  cursor: not-allowed;
+}
+
+.fileName {
+  color: #27ae60;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.tierInfo {
+  background: white;
+  border-left: 4px solid #3498db;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.tierInfoText {
+  margin: 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primaryBtn {
+  background: #3498db;
+  color: white;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.primaryBtn:hover:not(:disabled) {
+  background: #2980b9;
+}
+
+.primaryBtn:disabled {
+  background: #bdc3c7;
+  cursor: not-allowed;
+}
+
+.secondaryBtn {
+  background: #95a5a6;
+  color: white;
+}
+
+.secondaryBtn:hover {
+  background: #7f8c8d;
+}
+
+.overrideBtn {
+  padding: 6px 12px;
+  font-size: 12px;
+  background: #f39c12;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.overrideBtn:hover {
+  background: #e67e22;
+}
+
+.scoreCard {
+  background: white;
+  border: 2px solid #34495e;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.scoreItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.scoreItemLabel {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.scoreItemValue {
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.criteriaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.criterionCard {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.criterionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.criterionHeaderText {
+  font-size: 13px;
+  color: #2c3e50;
+}
+
+.criterionStatusFound {
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: #d4edda;
+  color: #155724;
+}
+
+.criterionStatusPartial {
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: #fff3cd;
+  color: #856404;
+}
+
+.criterionStatusMissing {
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.criterionScore {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.criterionConfidence {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+.evidenceLines {
+  font-size: 11px;
+  background: #f9f9f9;
+  padding: 5px;
+  border-radius: 3px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.overrideForm {
+  background: #f0f0f0;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+.overrideFormSelect,
+.overrideFormTextarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 6px;
+  font-size: 12px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+}
+
+.overrideFormTextarea {
+  min-height: 60px;
+  resize: vertical;
+}
+
+.overrideFormBtn {
+  padding: 6px 12px;
+  font-size: 11px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.overrideFormBtn:hover {
+  opacity: 0.9;
+}
+
+.overrideFormBtnCancel {
+  background: #95a5a6;
+}
+
+.gapTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+}
+
+.gapTableHeader {
+  background: #34495e;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.gapTableCell {
+  padding: 10px 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 13px;
+}
+
+.gapTableRowCritical {
+  border-left: 4px solid #ff0000;
+}
+
+.gapTableRowHigh {
+  border-left: 4px solid #ff8c00;
+}
+
+.gapTableRowMedium {
+  border-left: 4px solid #ffc700;
+}
+
+.gapTableRowLow {
+  border-left: 4px solid #0000ff;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 10px;
+  }
+
+  .heading1 {
+    font-size: 24px;
+  }
+
+  .heading2 {
+    font-size: 20px;
+  }
+
+  .scoreCard {
+    grid-template-columns: 1fr;
+  }
+
+  .criteriaGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .gapTable {
+    font-size: 12px;
+  }
+
+  .gapTableHeader,
+  .gapTableCell {
+    padding: 8px;
+  }
+}
